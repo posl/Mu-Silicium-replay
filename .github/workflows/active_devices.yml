@@ -1,6 +1,6 @@
 name: Build UEFI for active devices
 on:
-  workflow_dispatch:ß
+  workflow_dispatch:
 env:
   CI_BUILD: true
 jobs:
